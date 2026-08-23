@@ -6,6 +6,24 @@
 **Monacos** is a comprehensive indoor environmental monitoring system designed to track, analyze, and improve your living space's health. It combines real-time sensor data with advanced AI insights to provide actionable recommendations.
 
 ## 🚀 Key Features
+## 🌐 Live Demo
+
+🎥 **Project Demo:**  
+https://drive.google.com/drive/folders/1Er4pRbyhqdy4F2ezENYRZFxNI8wKynl_?usp=sharing
+
+## 📷 Hardware Prototype
+
+The Monacos Indoor Health Intelligence Hub is powered by an ESP32 microcontroller integrated with multiple environmental sensors for real-time indoor monitoring.
+
+<p align="center">
+  <img src="images/hardware_front.jpg" alt="Front View of Indoor Health Hub" width="45%">
+  <img src="images/hardware_top.jpg" alt="Top View of Indoor Health Hub" width="45%">
+</p>
+
+<p align="center">
+<b>Front View</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<b>Top View</b>
+</p>
 
 ### 📊 Real-Time Dashboard
 - **Live Monitoring**: Visualize critical metrics including Temperature, Humidity, PM2.5, PM10, Noise, and Light levels.
